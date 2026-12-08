@@ -1,5 +1,5 @@
 <!-- ============================================================
-     DEBANGSHU CHATTERJEE — GitHub Profile README -
+     DEBANGSHU CHATTERJEE — GitHub Profile README 
      ============================================================ -->
 
 <div align="center">
