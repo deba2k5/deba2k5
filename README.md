@@ -2,7 +2,7 @@
      DEBANGSHU CHATTERJEE — GitHub Profile README personal 
      ============================================================ -->
 
-<div align="center">
+<div align="center"> 
 
 ```
 ██████╗ ███████╗██████╗  █████╗ ███╗   ██╗ ██████╗ ███████╗██╗  ██╗██╗   ██╗
